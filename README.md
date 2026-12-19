@@ -21,32 +21,11 @@
 
 <h2 align="center">Selected <em>projects</em></h2>
 
-<p>
-  <img align="left" src="./assets/raggae.svg" width="84" alt="">
-  <strong><a href="https://daviddenisson.com.br/en/projetos/raggae/">Raggae ↗</a></strong> &nbsp;<code>Java</code> <code>Spring&nbsp;Boot</code><br>
-  Search PDFs with pgvector and jump to the passage behind each answer.
-  <br clear="left">
-</p>
-
-<p>
-  <img align="left" src="./assets/gaku.svg" width="84" alt="">
-  <strong><a href="https://daviddenisson.com.br/en/projetos/gaku/">Gaku ↗</a></strong> &nbsp;<code>NestJS</code> <code>BullMQ</code><br>
-  Turn class notes into quizzes and schedule flashcard reviews based on recall.
-  <br clear="left">
-</p>
-
-<p>
-  <img align="left" src="./assets/artoss.svg" width="84" alt="">
-  <strong><a href="https://daviddenisson.com.br/en/projetos/artoss/">Artos ↗</a></strong> &nbsp;<code>Bun</code> <code>Elysia</code><br>
-  Manage church finances and combine monthly reports across the congregations you oversee.
-  <br clear="left">
-</p>
-
-<p>
-  <img align="left" src="./assets/acheja.svg" width="84" alt="">
-  <strong><a href="https://daviddenisson.com.br/en/projetos/acheja/">Ache Já ↗</a></strong> &nbsp;<code>Node.js</code> <code>RabbitMQ</code><br>
-  Choose how far to travel and find nearby stores that carry what you need.
-  <br clear="left">
+<p align="center">
+  <a href="https://daviddenisson.com.br/en/projetos/raggae/"><img src="./assets/raggae.svg" width="362" alt="Raggae — Search PDFs and check each answer against the original passage. Java · Spring Boot · pgvector."></a>
+  <a href="https://daviddenisson.com.br/en/projetos/gaku/"><img src="./assets/gaku.svg" width="362" alt="Gaku — Turn notes into quizzes and schedule flashcard reviews based on recall. TypeScript · NestJS · BullMQ."></a>
+  <a href="https://daviddenisson.com.br/en/projetos/artoss/"><img src="./assets/artoss.svg" width="362" alt="Artos — Combine monthly financial reports across the churches you manage. Bun · Elysia · PostgreSQL."></a>
+  <a href="https://daviddenisson.com.br/en/projetos/acheja/"><img src="./assets/acheja.svg" width="362" alt="Ache Já — Choose a radius and find local shops that sell what you need. Node.js · RabbitMQ · Redis."></a>
 </p>
 
 <details>

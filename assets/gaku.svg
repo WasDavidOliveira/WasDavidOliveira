@@ -1,61 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 124 110" width="124" height="110" role="img" aria-label="gaku">
-  <title>gaku</title>
-  <defs>
-    <linearGradient id="paper" x2="0" y2="1">
-      <stop offset="0.0%" stop-color="#ffffff"/>
-      <stop offset="50.0%" stop-color="#f0faff"/>
-      <stop offset="100.0%" stop-color="#b6e3ff"/>
-    </linearGradient>
-    <linearGradient id="water" x2="0" y2="1">
-      <stop offset="0.0%" stop-color="#64efff"/>
-      <stop offset="50.0%" stop-color="#2485f3"/>
-      <stop offset="100.0%" stop-color="#0341c7"/>
-    </linearGradient>
-    <linearGradient id="lime" x2="0" y2="1">
-      <stop offset="0.0%" stop-color="#bdffcb"/>
-      <stop offset="50.0%" stop-color="#42d9a1"/>
-      <stop offset="100.0%" stop-color="#028269"/>
-    </linearGradient>
-    <linearGradient id="sun" x2="0" y2="1">
-      <stop offset="0.0%" stop-color="#fff696"/>
-      <stop offset="50.0%" stop-color="#ffac34"/>
-      <stop offset="100.0%" stop-color="#ef6720"/>
-    </linearGradient>
-    <linearGradient id="rose" x2="0" y2="1">
-      <stop offset="0.0%" stop-color="#ffb99f"/>
-      <stop offset="50.0%" stop-color="#ff617f"/>
-      <stop offset="100.0%" stop-color="#d91954"/>
-    </linearGradient>
-    <linearGradient id="violet" x2="0" y2="1">
-      <stop offset="0.0%" stop-color="#d3abff"/>
-      <stop offset="50.0%" stop-color="#8970ff"/>
-      <stop offset="100.0%" stop-color="#4234ba"/>
-    </linearGradient>
-    <linearGradient id="glass" x2="0" y2="1">
-      <stop offset="0.0%" stop-color="#ffffff"/>
-      <stop offset="50.0%" stop-color="#c9eaff"/>
-      <stop offset="100.0%" stop-color="#91cefc"/>
-    </linearGradient>
-    <radialGradient id="lens" cx=".36" cy=".23" r=".8">
-      <stop offset="0.0%" stop-color="#ffffff"/>
-      <stop offset="33.3%" stop-color="#b6f6ff"/>
-      <stop offset="66.7%" stop-color="#7ad9ff"/>
-      <stop offset="100.0%" stop-color="#3b9bfa"/>
-    </radialGradient>
-  </defs>
-  <ellipse cx="54" cy="99" rx="43" ry="5" fill="#67bfff" opacity=".23"/>
-  <g transform="rotate(-9 55 52)" >
-    <rect x="23" y="11" width="65" height="78" rx="8" fill="url(#violet)" stroke="#45389e" stroke-width="2.2"/>
-    <rect x="18" y="20" width="65" height="76" rx="8" fill="url(#paper)" stroke="#234da5" stroke-width="2.3"/>
-    <rect x="18" y="17" width="64" height="67" rx="8" fill="url(#water)" stroke="#2256b1" stroke-width="2.2"/>
-    <path fill="none" stroke="#204fc3" stroke-width="2" d="M31 18V83" stroke-linecap="round" stroke-linejoin="round" />
-    <rect x="41" y="28" width="31" height="16" rx="3" fill="url(#paper)" stroke="none" stroke-width="1"/>
-    <path fill="none" stroke="#4091d8" stroke-width="2" d="M49 36H64" stroke-linecap="round" stroke-linejoin="round" />
-    <path fill="none" stroke="#76b0f2" stroke-width="2" d="M24 90H79" stroke-linecap="round" stroke-linejoin="round" />
-    <path fill="url(#sun)" stroke="#b75c23" stroke-width="1.2" d="M42 87H54V104L48 99L42 104Z" />
+<svg xmlns="http://www.w3.org/2000/svg" width="362" height="178" viewBox="0 0 362 178" role="img" aria-labelledby="title description">
+  <title id="title">Gaku</title>
+  <desc id="description">Turn notes into quizzes and schedule flashcard reviews based on recall. TypeScript · NestJS · BullMQ.</desc>
+  <style>
+    .panel { fill: #f5faff; stroke: #cce3f5 }
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif }
+    .name { fill: #0b3054; font-size: 23px; font-weight: 650; letter-spacing: -.75px }
+    .copy { fill: #294661; font-size: 16px; letter-spacing: -.12px }
+    .tech { fill: #1b6096; font-size: 14px; font-weight: 500; word-spacing: 2px }
+    .icon { stroke: #096bd0 }
+    .link { stroke: #527a9c }
+    @media (prefers-color-scheme: dark) {
+      .panel { fill: #111e2e; stroke: #233d54 }
+      .name { fill: #f0f8ff }
+      .copy { fill: #c6d9eb }
+      .tech { fill: #94cfff }
+      .icon { stroke: #70c5ff }
+      .link { stroke: #86a9c9 }
+    }
+  </style>
+
+  <rect class="panel" x="5.5" y="6.5" width="351" height="165" rx="20"/>
+  <g class="icon" transform="translate(25 25)" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M15 9Q10 5 2.5 6v17Q10 22 15 26q5-4 12.5-3V10M15 9v17"/>
+    <path d="M22 2q0 5-5 5 5 0 5 5 0-5 5-5-5 0-5-5Z"/>
   </g>
-  <path fill="url(#sun)" stroke="#fff" stroke-width="2.5" d="M78 42Q80 65 101 69Q81 71 78 95Q72 72 54 69Q75 64 78 42Z" />
-  <g transform="translate(90 42) scale(0.63)" >
-    <path fill="#ffe57a" stroke="none" stroke-width="1" d="M0 -15Q1 -1 12 0Q1 1 0 15Q-1 1 -12 0Q-1 -1 0 -15" />
-  </g>
+  <text class="name" x="66" y="48">Gaku</text>
+  <path class="link" d="M321 47l13-13m-12 0h12v12" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text class="copy" x="27" y="85">Turn notes into quizzes and schedule<tspan x="27" dy="22">flashcard reviews based on recall.</tspan></text>
+  <text class="tech" x="27" y="149">TypeScript · NestJS · BullMQ</text>
 </svg>
