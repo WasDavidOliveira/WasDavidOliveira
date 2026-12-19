@@ -1,82 +1,52 @@
-<div align="center">
+<h1 align="center"><img src="./assets/night-city.svg" width="100%" alt="David Oliveira — Applied AI and Back-end Engineering"></h1>
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=16&pause=1000&color=FCE300&center=true&vCenter=true&width=500&lines=%3E+BACK-END+DEVELOPER+%2F%2F+ARCHITECTURE+%26+DEVOPS;%3E+BUILDING+ROBUST+%26+EFFICIENT+SOLUTIONS;%3E+STATUS%3A+ONLINE+%E2%96%88+READY+TO+BUILD)
+<p align="center">
+  <strong>Software engineer based in Alagoas, Brazil.</strong><br>
+  I build search systems and APIs in Java and TypeScript, with a focus on AI that cites its sources.
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://daviddenisson.com.br/en/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/daviddenisson/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://github.com/WasDavidOliveira?tab=repositories">Repositories</a>
+</p>
 
-<img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExYzJnc2NyeDhmdnFoZDltd3l6MGsyNnhxemFvZ2wyb3E5dmZlMmx6NyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/SUcnmocyRKkfSil9xd/giphy.gif" width="100%" alt="cyberpunk gif"/>
+## <img src="./assets/projects.svg" width="272" alt="01 · Selected work">
 
-</div>
+<p>
+  <a href="https://daviddenisson.com.br/en/projetos/raggae/"><img align="left" src="./assets/raggae.svg" width="86" alt=""></a>
+  <strong><a href="https://daviddenisson.com.br/en/projetos/raggae/">Raggae ↗</a></strong> &nbsp; <code>Java</code> <code>Spring Boot</code><br>
+  Raggae uses pgvector to search a team’s PDFs. Readers can follow each citation to the exact passage behind an AI answer.
+  <br clear="left">
+</p>
 
----
+<p>
+  <a href="https://daviddenisson.com.br/en/projetos/gaku/"><img align="left" src="./assets/gaku.svg" width="86" alt=""></a>
+  <strong><a href="https://daviddenisson.com.br/en/projetos/gaku/">Gaku ↗</a></strong> &nbsp; <code>NestJS</code> <code>BullMQ</code><br>
+  Students turn slides and PDFs into quizzes and flashcards. Gaku schedules the next review based on how well each student remembers a card.
+  <br clear="left">
+</p>
 
-```typescript
-// NIGHT CITY CORP — EMPLOYEE FILE
-const david = {
-  handle   : "daviddenisson.com.br",
-  role     : "Back-end Developer",
-  location : "São José da Laje, AL — Brasil",
-  focus    : ["Scalable Systems", "Clean Architecture", "DevOps"],
-  stack    : ["Java", "Spring Boot", "TypeScript", "Node.js", "Oracle"],
-  status   : ">> AVAILABLE FOR COLLABORATION",
-};
-```
+<p>
+  <a href="https://daviddenisson.com.br/en/projetos/artoss/"><img align="left" src="./assets/artoss.svg" width="86" alt=""></a>
+  <strong><a href="https://daviddenisson.com.br/en/projetos/artoss/">Artos ↗</a></strong> &nbsp; <code>Bun</code> <code>Elysia</code><br>
+  Treasurers can close the books for several congregations at once. The API checks permissions for each church before combining monthly reports.
+  <br clear="left">
+</p>
 
----
+<p>
+  <a href="https://daviddenisson.com.br/en/projetos/acheja/"><img align="left" src="./assets/acheja.svg" width="86" alt=""></a>
+  <strong><a href="https://daviddenisson.com.br/en/projetos/acheja/">Ache Já ↗</a></strong> &nbsp; <code>Node.js</code> <code>RabbitMQ</code><br>
+  Shoppers choose a radius and PostgreSQL finds nearby stores. The API queues clicks and views so shoppers don’t wait for analytics.
+  <br clear="left">
+</p>
 
-<div align="center">
+## <img src="./assets/articles.svg" width="272" alt="02 · Field notes">
 
-**`// TECH.STACK`**
+- [How to evaluate RAG retrieval before testing the model](https://daviddenisson.com.br/en/artigos/avaliar-rag/) · [PT-BR](https://daviddenisson.com.br/artigos/avaliar-rag/)
+- [Cache no back-end: muito além do Redis](https://blog.daviddenisson.com.br/architecture/cache-no-backend-muito-alem-do-redis)
+- [Como lidar com requisições duplicadas no back-end](https://blog.daviddenisson.com.br/architecture/como-lidar-com-requisicoes-duplicadas)
 
-### `> BACKEND`
+<p align="center"><sub>Open to collaboration &nbsp; // &nbsp; <a href="mailto:david-oliveira.code@proton.me">david-oliveira.code@proton.me</a></sub></p>
 
-![Java](https://img.shields.io/badge/Java-FCE300?style=flat-square\&logo=openjdk\&logoColor=0D0D0D)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-FCE300?style=flat-square\&logo=springboot\&logoColor=0D0D0D)
-![Node.js](https://img.shields.io/badge/Node.js-FCE300?style=flat-square\&logo=node.js\&logoColor=0D0D0D)
-![TypeScript](https://img.shields.io/badge/TypeScript-FCE300?style=flat-square\&logo=typescript\&logoColor=0D0D0D)
-![JavaScript](https://img.shields.io/badge/JavaScript-FCE300?style=flat-square\&logo=javascript\&logoColor=0D0D0D)
-
-### `> DATABASE`
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-00B8FF?style=flat-square\&logo=postgresql\&logoColor=0D0D0D)
-![MySQL](https://img.shields.io/badge/MySQL-00B8FF?style=flat-square\&logo=mysql\&logoColor=0D0D0D)
-![Redis](https://img.shields.io/badge/Redis-00B8FF?style=flat-square\&logo=redis\&logoColor=0D0D0D)
-
-### `> ARCHITECTURE & INFRA`
-
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF003C?style=flat-square\&logo=rabbitmq\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-FF003C?style=flat-square\&logo=docker\&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-FF003C?style=flat-square\&logo=fastapi\&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-FF003C?style=flat-square\&logo=buffer\&logoColor=white)
-
-### `> FRONTEND`
-
-![React](https://img.shields.io/badge/React-8A5CFF?style=flat-square\&logo=react\&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-8A5CFF?style=flat-square\&logo=next.js\&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-8A5CFF?style=flat-square\&logo=tailwindcss\&logoColor=white)
-
-
-</div>
-
----
-
-<div align="center">
-
-**`// ACCESS.LINKS`**
-
-[![Portfolio](https://img.shields.io/badge/◈_PORTFOLIO-0D0D0D?style=flat-square&logoColor=FCE300)](https://daviddenisson.com.br)
-[![LinkedIn](https://img.shields.io/badge/◈_LINKEDIN-0D0D0D?style=flat-square&logoColor=FCE300)](https://www.linkedin.com/in/davidoliveiradev/)
-[![Projects](https://img.shields.io/badge/◈_PROJECTS-0D0D0D?style=flat-square&logoColor=FCE300)](https://github.com/DaviProgramming?tab=repositories)
-[![Email](https://img.shields.io/badge/◈_EMAIL-0D0D0D?style=flat-square&logoColor=FCE300)](mailto:david-oliveira.code@proton.me)
-
-<br/>
-
-```
-▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
-  Wake the f**k up, Samurai! WE HAVE A CODE TO SHIP.
-▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
-```
-
-<sub>Made with ☕ and code · Night City, 2077</sub>
-
-</div>
+<img src="./assets/end.svg" width="100%" alt="">
