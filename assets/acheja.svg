@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 124 110" width="124" height="110" role="img" aria-label="acheja">
+  <title>acheja</title>
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop offset="0.0%" stop-color="#ffffff"/>
+      <stop offset="50.0%" stop-color="#f0faff"/>
+      <stop offset="100.0%" stop-color="#b6e3ff"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop offset="0.0%" stop-color="#64efff"/>
+      <stop offset="50.0%" stop-color="#2485f3"/>
+      <stop offset="100.0%" stop-color="#0341c7"/>
+    </linearGradient>
+    <linearGradient id="lime" x2="0" y2="1">
+      <stop offset="0.0%" stop-color="#bdffcb"/>
+      <stop offset="50.0%" stop-color="#42d9a1"/>
+      <stop offset="100.0%" stop-color="#028269"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop offset="0.0%" stop-color="#fff696"/>
+      <stop offset="50.0%" stop-color="#ffac34"/>
+      <stop offset="100.0%" stop-color="#ef6720"/>
+    </linearGradient>
+    <linearGradient id="rose" x2="0" y2="1">
+      <stop offset="0.0%" stop-color="#ffb99f"/>
+      <stop offset="50.0%" stop-color="#ff617f"/>
+      <stop offset="100.0%" stop-color="#d91954"/>
+    </linearGradient>
+    <linearGradient id="violet" x2="0" y2="1">
+      <stop offset="0.0%" stop-color="#d3abff"/>
+      <stop offset="50.0%" stop-color="#8970ff"/>
+      <stop offset="100.0%" stop-color="#4234ba"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop offset="0.0%" stop-color="#ffffff"/>
+      <stop offset="50.0%" stop-color="#c9eaff"/>
+      <stop offset="100.0%" stop-color="#91cefc"/>
+    </linearGradient>
+    <radialGradient id="lens" cx=".36" cy=".23" r=".8">
+      <stop offset="0.0%" stop-color="#ffffff"/>
+      <stop offset="33.3%" stop-color="#b6f6ff"/>
+      <stop offset="66.7%" stop-color="#7ad9ff"/>
+      <stop offset="100.0%" stop-color="#3b9bfa"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="54" cy="99" rx="43" ry="5" fill="#67bfff" opacity=".23"/>
+  <path fill="url(#paper)" stroke="#2983c6" stroke-width="2" d="M13 65L40 55L68 65L91 55L102 89L73 98L39 89L9 98Z" />
+  <path fill="url(#lime)" stroke="none" stroke-width="1" d="M18 68L37 61L35 85L14 91ZM69 68L88 61L96 85L74 92Z" />
+  <path fill="none" stroke="#fff" stroke-width="4" d="M14 73L64 91M91 70L73 82L75 93" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="55" cy="80" rx="17" ry="4" fill="#125195" opacity=".45"/>
+  <path fill="url(#rose)" stroke="#cf2c58" stroke-width="2" d="M55 81C45 69 26 51 26 37A29 29 0 1 1 84 37C84 53 64 71 55 81Z" />
+  <circle cx="55" cy="36" r="13" fill="url(#paper)" stroke="#c42e60" stroke-width="2.5"/>
+  <path fill="none" stroke="#ffdada" stroke-width="3" d="M34 29Q37 19 49 15" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://daviddenisson.com.br/en/">
     <picture>
-      <source media="(max-width: 600px)" srcset="./assets/sky-mobile.webp">
-      <img src="./assets/sky.webp" width="100%" alt="David Oliveira · AI Engineer &amp; Software Engineer">
+      <source media="(max-width: 600px)" srcset="./assets/sky-mobile.svg">
+      <img src="./assets/sky.svg" width="100%" alt="David Oliveira · AI Engineer &amp; Software Engineer">
     </picture>
   </a>
 </p>
@@ -10,22 +10,43 @@
 <p align="center">
   <strong>Based in Alagoas, Brazil.</strong><br>
   I build AI products and back-end systems in Java and TypeScript.<br>
-  When a tool gives you an answer, I want you to be able to check the source.
+  My search tools let you trace an answer back to its source.
 </p>
 
 <p align="center">
-  <a href="https://daviddenisson.com.br/en/"><img width="92" src="./assets/portfolio.webp" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/daviddenisson/"><img width="92" src="./assets/linkedin.webp" alt="LinkedIn"></a>
-  <a href="mailto:david-oliveira.code@proton.me"><img width="92" src="./assets/email.webp" alt="Email"></a>
+  <a href="https://daviddenisson.com.br/en/"><img width="92" src="./assets/portfolio.svg" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/daviddenisson/"><img width="92" src="./assets/linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:david-oliveira.code@proton.me"><img width="92" src="./assets/email.svg" alt="Email"></a>
 </p>
 
 <h2 align="center">Selected <em>projects</em></h2>
 
-<p align="center">
-  <a href="https://daviddenisson.com.br/en/projetos/raggae/"><img src="./assets/raggae.webp" width="362" alt="Raggae — Search PDFs and verify each answer against the original passage. Java, Spring Boot and pgvector."></a>
-  <a href="https://daviddenisson.com.br/en/projetos/gaku/"><img src="./assets/gaku.webp" width="362" alt="Gaku — Create quizzes and flashcards from class notes. TypeScript, NestJS and BullMQ."></a>
-  <a href="https://daviddenisson.com.br/en/projetos/artoss/"><img src="./assets/artoss.webp" width="362" alt="Artos — Manage finances and consolidate reports across churches. Bun, Elysia and PostgreSQL."></a>
-  <a href="https://daviddenisson.com.br/en/projetos/acheja/"><img src="./assets/acheja.webp" width="362" alt="Ache Já — Find products in nearby stores. Node.js, RabbitMQ and Redis."></a>
+<p>
+  <img align="left" src="./assets/raggae.svg" width="84" alt="">
+  <strong><a href="https://daviddenisson.com.br/en/projetos/raggae/">Raggae ↗</a></strong> &nbsp;<code>Java</code> <code>Spring&nbsp;Boot</code><br>
+  Search PDFs with pgvector and jump to the passage behind each answer.
+  <br clear="left">
+</p>
+
+<p>
+  <img align="left" src="./assets/gaku.svg" width="84" alt="">
+  <strong><a href="https://daviddenisson.com.br/en/projetos/gaku/">Gaku ↗</a></strong> &nbsp;<code>NestJS</code> <code>BullMQ</code><br>
+  Turn class notes into quizzes and schedule flashcard reviews based on recall.
+  <br clear="left">
+</p>
+
+<p>
+  <img align="left" src="./assets/artoss.svg" width="84" alt="">
+  <strong><a href="https://daviddenisson.com.br/en/projetos/artoss/">Artos ↗</a></strong> &nbsp;<code>Bun</code> <code>Elysia</code><br>
+  Manage church finances and combine monthly reports across the congregations you oversee.
+  <br clear="left">
+</p>
+
+<p>
+  <img align="left" src="./assets/acheja.svg" width="84" alt="">
+  <strong><a href="https://daviddenisson.com.br/en/projetos/acheja/">Ache Já ↗</a></strong> &nbsp;<code>Node.js</code> <code>RabbitMQ</code><br>
+  Choose how far to travel and find nearby stores that carry what you need.
+  <br clear="left">
 </p>
 
 <details>
@@ -51,9 +72,4 @@
   <a href="mailto:david-oliveira.code@proton.me">david-oliveira.code@proton.me</a>
 </p>
 
-<a href="https://daviddenisson.com.br/en/#rodape">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/meadow.webp">
-    <img src="./assets/channels.webp" width="100%" alt="Visit my portfolio and switch channels on the retro computer">
-  </picture>
-</a>
+<img src="./assets/hills.svg" width="100%" alt="">

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 52" width="140" height="52" role="img" aria-label="Email">
+  <title>Email</title>
+  <defs>
+    <linearGradient id="coat" x2="0" y2="1">
+      <stop offset="0.0%" stop-color="#365979"/>
+      <stop offset="50.0%" stop-color="#143452"/>
+      <stop offset="100.0%" stop-color="#081d38"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="3" width="136" height="46" rx="23" fill="url(#coat)" stroke="#072c4f" stroke-width="1.4"/>
+  <path fill="#fff" stroke="none" stroke-width="1" d="M8 23Q11 6 27 5H113Q130 6 132 23Q73 15 8 23Z" opacity=".15"/>
+  <path fill="none" stroke="#fff" stroke-width="1.6" d="M16 9Q22 5 28 5H111Q118 5 123 9" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
+  <g transform="translate(25 14)" >
+    <path fill="none" stroke="#fff" stroke-width="1.9" d="M2 5h20v14H2ZM2 5l10 8L22 5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text x="57" y="32.8" font-size="19" font-weight="600" font-family="Arial,Helvetica,sans-serif" letter-spacing="-.5" fill="#fff">Email</text>
+</svg>
