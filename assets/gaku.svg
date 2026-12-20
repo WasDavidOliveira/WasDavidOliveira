@@ -1,32 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="362" height="178" viewBox="0 0 362 178" role="img" aria-labelledby="title description">
-  <title id="title">Gaku</title>
-  <desc id="description">Turn notes into quizzes and schedule flashcard reviews based on recall. TypeScript · NestJS · BullMQ.</desc>
-  <style>
-    .panel { fill: #f5faff; stroke: #cce3f5 }
-    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif }
-    .name { fill: #0b3054; font-size: 23px; font-weight: 650; letter-spacing: -.75px }
-    .copy { fill: #294661; font-size: 16px; letter-spacing: -.12px }
-    .tech { fill: #1b6096; font-size: 14px; font-weight: 500; word-spacing: 2px }
-    .icon { stroke: #096bd0 }
-    .link { stroke: #527a9c }
-    @media (prefers-color-scheme: dark) {
-      .panel { fill: #111e2e; stroke: #233d54 }
-      .name { fill: #f0f8ff }
-      .copy { fill: #c6d9eb }
-      .tech { fill: #94cfff }
-      .icon { stroke: #70c5ff }
-      .link { stroke: #86a9c9 }
-    }
-  </style>
-
-  <rect class="panel" x="5.5" y="6.5" width="351" height="165" rx="20"/>
-  <g class="icon" transform="translate(25 25)" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M15 9Q10 5 2.5 6v17Q10 22 15 26q5-4 12.5-3V10M15 9v17"/>
-    <path d="M22 2q0 5-5 5 5 0 5 5 0-5 5-5-5 0-5-5Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="210" viewBox="0 0 360 210" role="img" aria-label="Gaku — Turn notes into quizzes and schedule flashcard reviews based on recall.">
+  <defs>
+    <linearGradient id="art01back" x2="1" y2="1">
+      <stop stop-color="#d7cdff"/>
+      <stop offset="1" stop-color="#6551c4"/>
+    </linearGradient>
+    <linearGradient id="art01paper" x2="0.33" y2="1">
+      <stop stop-color="#d7cdff"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+  </defs>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="3" y="26" width="354" height="181" rx="17" fill="#6551c4"/>
+    <path d="M5 98V39Q5 23 22 23H182L202 12Q207 9 217 9H338Q355 9 355 26V130Z" fill="url(#art01back)"/>
+    <g transform="rotate(-4 212 45)">
+      <rect x="123" y="19" width="212" height="87" rx="9" fill="white" stroke="#d7cdff"/>
+      <path d="M154 33h117m-117 8h65" stroke="#d7cdff" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+    <g transform="rotate(3 188 38)">
+      <rect x="172" y="28" width="159" height="63" rx="8" fill="#fff" stroke="#d7cdff"/>
+      <path d="M192 41h70m8 0h30" stroke="#d7cdff" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <path d="M4 39Q4 24 21 24H116Q126 24 133 33L145 48Q151 56 162 56H339Q356 56 356 73V188Q356 205 339 205H21Q4 205 4 188Z" fill="url(#art01paper)" stroke="#d7cdff" stroke-width="1.3"/>
+    <path d="M7 56V40Q7 27 22 27H116Q125 27 131 35L143 50Q149 59 162 59H335" stroke="white" fill="none" stroke-width="2" opacity=".8"/>
+    <text x="24" y="48" font-size="12" fill="#6551c4" font-weight="700" font-family="Consolas, monospace" letter-spacing=".4">02 / STUDY</text>
+    <text x="24" y="93" font-size="30" fill="#09294b" font-weight="600" letter-spacing="-1.2">Gaku</text>
+    <path d="M319 90l13 -13m-12 0h12v12" stroke="#6551c4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <text x="24" y="125" font-size="16" fill="#09294b" font-weight="400" >Turn notes into quizzes and schedule</text>
+    <text x="24" y="147" font-size="16" fill="#09294b" font-weight="400" >flashcard reviews based on recall.</text>
+    <text x="24" y="184" font-size="14" fill="#6551c4" font-weight="600" >TypeScript · NestJS · BullMQ</text>
   </g>
-  <text class="name" x="66" y="48">Gaku</text>
-  <path class="link" d="M321 47l13-13m-12 0h12v12" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-
-  <text class="copy" x="27" y="85">Turn notes into quizzes and schedule<tspan x="27" dy="22">flashcard reviews based on recall.</tspan></text>
-  <text class="tech" x="27" y="149">TypeScript · NestJS · BullMQ</text>
 </svg>
